@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "profagent": {
+      "type": "http",
+      "url": "https://profagent-api.shakerapp.ai/mcp"
+    }
+  }
+}
