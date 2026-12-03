@@ -1,7 +1,7 @@
 {
   "name": "profagent",
   "version": "0.1.0",
-  "displayName": "ПрофАгент: ИИ для 1С",
+  "displayName": "1С Профагент",
   "description": "Read organizations and turnover balance reports from your connected 1C database through ProfAgent.",
   "author": {
     "name": "SHEIKER, OSOO",
